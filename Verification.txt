@@ -1,0 +1,25 @@
+PROJECT VERIFICATION
+Source: original Capstone3_Sample_Sales.xlsx and book list.txt.
+
+Programmatic checks:
+- Rebuilt monthly table from both course inputs: 39,586 monthly fact rows.
+- Matched the entire embedded Sales table to the rebuilt table.
+- Matched the entire embedded Products table (669 products).
+- Data_Audit.csv matched the independently regenerated audit byte-for-byte.
+- 70,870 source sales rows; 48 months, Jan 2022 to Dec 2025.
+- 90 matched non-textbook book titles and authors.
+- Total sales: $15,817,592.08
+- In-store: $7,996,850.12; online: $7,820,741.96
+- Texas: $8,330,564.57; Florida: $6,092,424.60;
+  South Carolina: $1,394,602.91
+- Strongest month: May 2025, $815,595.94
+- Technology & Accessories: $11,503,243.89
+- Bestselling general book: Harry Potter and the Sorcerer's Stone,
+  J.K. Rowling, $10,845.00.
+- Found two report-page definitions containing the four required visual
+  types, descriptive headers and slicers.
+- Parsed all model and report JSON files successfully.
+
+Remaining: Open, refresh and render in Power BI Desktop; verify filters and
+visuals, save the .pbix, publish, record your own demonstration, update
+the README link, and push to GitHub. No class-account actions were performed.
